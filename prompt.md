@@ -1,19 +1,18 @@
-Follow the repository instructions in AGENTS.md.
+Follow AGENTS.md.
 
-Enter REVIEW mode.
+Investigate the failure in DefaultPwvServiceIT.
 
-Load .github/skills/feature-review/SKILL.md and use Graphify to verify the current local feature implementation against the requirements defined in:
+1. Inspect existing Maven Surefire and Failsafe reports.
+2. Identify the exact failing test and root cause.
+3. Use Graphify to locate relevant dependencies and execution paths.
+4. Limit each Graphify query to 1000 tokens.
+5. Read only relevant source code sections.
+6. Identify the minimal necessary fix.
+7. Request approval before modifying code or executing targeted tests.
+8. Verify the fix using the relevant integration test.
 
-docs/requirements/feature-requirements.md
+Do not load the entire repository or complete Maven logs into context.
 
-Use the relevant Spring Boot, JUnit and Testcontainers skills on demand.
+Do not modify unrelated code. Do not execute tests against production systems.
 
-Review all applicable committed, staged, unstaged and untracked changes against the local develop branch.
-
-Process requirements sequentially. Provide concrete source-code evidence, requirements traceability, severity-ranked findings, regression risks and missing test scenarios.
-
-Limit Graphify query results to 1500 tokens per query. Do not load the entire repository into context.
-
-Do not modify application code or tests. Request approval before executing tests.
-
-Return a complete feature implementation review report.
+Preserve findings before context compression.
