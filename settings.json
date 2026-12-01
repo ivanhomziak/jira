@@ -1,0 +1,35 @@
+
+{
+  "env": {
+    "DMR_API_KEY": "not-needed"
+  },
+  "modelProviders": {
+    "openai": [
+      {
+        "id": "docker.io/ai/qwen3.6:35b-a3b-q4_K_M",
+        "name": "Qwen3.6 Local",
+        "envKey": "DMR_API_KEY",
+        "baseUrl": "http://localhost:12434/engines/v1",
+        "generationConfig": {
+          "timeout": 300000,
+          "streamIdleTimeoutMs": 600000,
+          "maxRetries": 1,
+          "contextWindowSize": 16384,
+          "samplingParams": {
+            "temperature": 0.6,
+            "top_p": 0.95,
+            "max_tokens": 4096
+          }
+        }
+      }
+    ]
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    }
+  },
+  "model": {
+    "name": "docker.io/ai/qwen3.6:35b-a3b-q4_K_M"
+  }
+}
