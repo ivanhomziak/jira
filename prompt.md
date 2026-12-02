@@ -1,18 +1,16 @@
-Follow AGENTS.md.
+docker model logs 2>&1 | grep -E 'n_slots|n_ctx_slot' | tail -5
 
-Investigate the failure in DefaultPwvServiceIT.
+Perform read-only environment diagnostics.
 
-1. Inspect existing Maven Surefire and Failsafe reports.
-2. Identify the exact failing test and root cause.
-3. Use Graphify to locate relevant dependencies and execution paths.
-4. Limit each Graphify query to 1000 tokens.
-5. Read only relevant source code sections.
-6. Identify the minimal necessary fix.
-7. Request approval before modifying code or executing targeted tests.
-8. Verify the fix using the relevant integration test.
+Report:
 
-Do not load the entire repository or complete Maven logs into context.
+1. Loaded project instruction files.
+2. Available Agent Skills.
+3. Available MCP servers.
+4. Graphify CLI availability.
+5. SpecKit availability.
+6. Current working directory.
 
-Do not modify unrelated code. Do not execute tests against production systems.
+Distinguish automatically loaded instructions from files discovered through tools.
 
-Preserve findings before context compression.
+Do not modify files, execute tests, or access external services.
