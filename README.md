@@ -5,3 +5,9 @@ DMR_API_KEY=not-needed qwen \
 DMR_API_KEY=not-needed qwen \
   --auth-type openai \
   --model docker.io/ai/qwen3.8:latest
+
+
+
+curl -fsS 'http://127.0.0.1:12434/engines/v1/models'
+
+docker desktop enable model-runner --tcp=12434
