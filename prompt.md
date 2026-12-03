@@ -1,37 +1,24 @@
-Act as a Senior Java Software Engineer.
+Act as the Software Architect for this repository.
 
-Read and follow the repository instructions in AGENTS.md.
+Task: [GitHub issue URL]
+Requirements and acceptance criteria: [Paste the issue text here.]
 
-Your task is defined in @tasks/TASK-9618980.md.
+Inspect the relevant code, tests, and repository instructions. Cite specific
+files or symbols to support your findings. If a missing requirement affects
+the architecture, an interface contract, or the acceptance criteria, ask me
+before making that decision.
 
-Analysis rules
+Prepare an implementation plan that another engineer can follow:
+1. Define the scope, expected behavior, and acceptance criteria.
+2. Recommend a design and explain the key trade-offs. Identify the components
+   and files to change, including any contract changes, migrations, or
+   failure-handling behavior.
+3. Break the work into ordered tasks. Give each task an ID, its dependencies,
+   and a concrete way to verify completion.
+4. List the relevant test commands and any remaining risks.
 
-* Inspect the current Git status and diff before making changes.
-* Identify any existing partial implementation.
-* Use Graphify only for targeted dependency discovery when necessary.
-* Prefer exact class and method names over broad graph queries.
-* Limit individual Graphify queries to a budget of 1,000 tokens.
-* Do not traverse the entire repository graph.
-* Read only source files directly relevant to the task.
-* Treat actual source code as the source of truth.
-* Do not invent classes, methods, dependencies, or requirements.
+If Spec Kit is configured, structure the deliverables as spec.md, plan.md,
+and tasks.md. Show me the proposed artifacts before writing them.
 
-Implementation rules
-
-* Identify the affected components and propose a concise implementation plan.
-* Implement the solution in small, independently verifiable steps.
-* Preserve backward compatibility.
-* Consider concurrency, transactions, error handling, idempotency, and partial failures where relevant.
-* Avoid unrelated refactoring.
-* Add or update relevant tests.
-* Run targeted Maven tests before running the full build.
-
-Context management
-
-* Keep tool outputs concise.
-* Avoid rereading unchanged files.
-* Do not repeat completed analysis.
-* Do not load unrelated modules into context.
-* Maintain a concise summary of completed work and remaining tasks.
-
-Start by reviewing the task requirements and current repository state. Present the implementation plan before modifying source code.
+Do not modify application code. Present the plan for my approval and finish
+with a short handoff for the engineer who will implement it.
