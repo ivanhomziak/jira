@@ -1,16 +1,15 @@
-docker model logs 2>&1 | grep -E 'n_slots|n_ctx_slot' | tail -5
+Resume the previous task using the existing conversation history and current working tree.
 
-Perform read-only environment diagnostics.
+* Preserve all verified findings and previously implemented changes.
+* Inspect the current Git diff before modifying anything.
+* Use existing Surefire and Failsafe XML reports.
+* Do not repeat completed investigations unnecessarily.
+* Do not read entire Maven logs or the full repository.
+* Use Graphify for targeted navigation.
+* Process one failing test class at a time.
+* Verify each root cause against actual source code.
+* Request approval before executing tests or modifying files, unless already authorized.
+* Maintain a compact progress checkpoint.
+* Do not access external services.
 
-Report:
-
-1. Loaded project instruction files.
-2. Available Agent Skills.
-3. Available MCP servers.
-4. Graphify CLI availability.
-5. SpecKit availability.
-6. Current working directory.
-
-Distinguish automatically loaded instructions from files discovered through tools.
-
-Do not modify files, execute tests, or access external services.
+Continue from the last verified checkpoint. Distinguish completed work from pending work.
